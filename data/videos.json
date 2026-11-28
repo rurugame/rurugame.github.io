@@ -1,12 +1,42 @@
 {
  "videos": [
   {
+   "id": "p7JkAbUmVW0",
+   "title": "エターニスをどう見ているか？",
+   "published": "2026-11-28T23:47:28+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 166,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "FZUYhPPTht8",
+   "title": "リーダーシップについて",
+   "published": "2026-11-28T23:21:01+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 1691,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "IV1dtGrzxbs",
+   "title": "シリウスの良さは？",
+   "published": "2026-11-28T23:00:10+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 1014,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "hjmV-9dwxBo",
    "title": "サンディアは持っておいた方が良い",
    "published": "2026-11-28T05:07:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 10641,
+   "views": 10801,
    "excerpt": "",
    "description": ""
   },
@@ -16,7 +46,7 @@
    "published": "2026-11-28T04:42:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 13283,
+   "views": 13287,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +56,7 @@
    "published": "2026-11-27T22:28:08+00:00",
    "short": true,
    "kind": "short",
-   "views": 45139,
+   "views": 45390,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +86,7 @@
    "published": "2026-11-27T09:33:25+00:00",
    "short": true,
    "kind": "short",
-   "views": 90946,
+   "views": 91358,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +106,7 @@
    "published": "2026-11-26T07:23:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 34768,
+   "views": 34833,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +116,7 @@
    "published": "2026-11-26T06:56:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 25155,
+   "views": 25209,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +126,7 @@
    "published": "2026-11-26T06:43:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 27899,
+   "views": 27910,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +136,7 @@
    "published": "2026-11-26T04:54:57+00:00",
    "short": true,
    "kind": "short",
-   "views": 22422,
+   "views": 22428,
    "excerpt": "",
    "description": ""
   },
@@ -146,7 +176,7 @@
    "published": "2026-11-25T10:26:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 23447,
+   "views": 23453,
    "excerpt": "",
    "description": ""
   },
@@ -767,36 +797,6 @@
    "short": true,
    "kind": "short",
    "views": 12926,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "sCh511qPWgM",
-   "title": "悪魔のベロベロで楽しむ男",
-   "published": "2026-11-05T13:12:20+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 13563,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "A1XYO8ETBqE",
-   "title": "次の新メタルはゴリラあるか？",
-   "published": "2026-11-05T12:43:08+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 10435,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "TCSdnLWkbDk",
-   "title": "ヴェルヴェーヌのLv.60について",
-   "published": "2026-11-04T22:30:04+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 16601,
    "excerpt": "",
    "description": ""
   }
