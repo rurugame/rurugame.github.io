@@ -1,12 +1,32 @@
 {
  "videos": [
   {
+   "id": "AiiO00xnBwE",
+   "title": "エターニスやっぱりもどかしい",
+   "published": "2026-11-29T00:50:50+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 1441,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "ar1UXEyzugs",
+   "title": "配信者の役目",
+   "published": "2026-11-29T00:41:14+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 469,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "p7JkAbUmVW0",
    "title": "エターニスをどう見ているか？",
    "published": "2026-11-28T23:47:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 166,
+   "views": 980,
    "excerpt": "",
    "description": ""
   },
@@ -16,7 +36,7 @@
    "published": "2026-11-28T23:21:01+00:00",
    "short": true,
    "kind": "short",
-   "views": 1691,
+   "views": 4013,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +46,7 @@
    "published": "2026-11-28T23:00:10+00:00",
    "short": true,
    "kind": "short",
-   "views": 1014,
+   "views": 1710,
    "excerpt": "",
    "description": ""
   },
@@ -36,7 +56,7 @@
    "published": "2026-11-28T05:07:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 10801,
+   "views": 10990,
    "excerpt": "",
    "description": ""
   },
@@ -46,7 +66,7 @@
    "published": "2026-11-28T04:42:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 13287,
+   "views": 13436,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +76,7 @@
    "published": "2026-11-27T22:28:08+00:00",
    "short": true,
    "kind": "short",
-   "views": 45390,
+   "views": 45819,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +96,7 @@
    "published": "2026-11-27T10:19:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 23046,
+   "views": 23220,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +106,7 @@
    "published": "2026-11-27T09:33:25+00:00",
    "short": true,
    "kind": "short",
-   "views": 91358,
+   "views": 92516,
    "excerpt": "",
    "description": ""
   },
@@ -116,7 +136,7 @@
    "published": "2026-11-26T06:56:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 25209,
+   "views": 25251,
    "excerpt": "",
    "description": ""
   },
@@ -136,7 +156,7 @@
    "published": "2026-11-26T04:54:57+00:00",
    "short": true,
    "kind": "short",
-   "views": 22428,
+   "views": 22434,
    "excerpt": "",
    "description": ""
   },
@@ -156,7 +176,7 @@
    "published": "2026-11-25T10:47:59+00:00",
    "short": true,
    "kind": "short",
-   "views": 14920,
+   "views": 14931,
    "excerpt": "",
    "description": ""
   },
@@ -777,26 +797,6 @@
    "short": true,
    "kind": "short",
    "views": 14605,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "Mlu2wb3zrFc",
-   "title": "やっぱり全員ヤバい",
-   "published": "2026-11-06T02:19:38+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 21531,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "xnqo22J7haQ",
-   "title": "コスモコスモコスモ",
-   "published": "2026-11-05T22:30:39+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 12926,
    "excerpt": "",
    "description": ""
   }
