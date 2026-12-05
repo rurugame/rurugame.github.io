@@ -1,12 +1,32 @@
 {
  "videos": [
   {
+   "id": "3o4qgcj4Gho",
+   "title": "カイ、前田、アマテラス、誰を育てるか？",
+   "published": "2026-12-05T02:00:16+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 1317,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "LgBMZUY0Q-Y",
+   "title": "Lv.60のハデスについて",
+   "published": "2026-12-04T23:00:13+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 8588,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "is-qt9vjQ_w",
    "title": "レジェランで遊ぶ",
    "published": "2026-12-04T02:00:08+00:00",
    "short": true,
    "kind": "short",
-   "views": 22670,
+   "views": 27941,
    "excerpt": "",
    "description": ""
   },
@@ -16,7 +36,7 @@
    "published": "2026-12-03T22:00:21+00:00",
    "short": true,
    "kind": "short",
-   "views": 22443,
+   "views": 24916,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +46,7 @@
    "published": "2026-12-03T10:15:06+00:00",
    "short": true,
    "kind": "short",
-   "views": 7963,
+   "views": 8687,
    "excerpt": "",
    "description": ""
   },
@@ -36,7 +56,7 @@
    "published": "2026-12-03T10:09:30+00:00",
    "short": true,
    "kind": "short",
-   "views": 36231,
+   "views": 37939,
    "excerpt": "",
    "description": ""
   },
@@ -46,7 +66,7 @@
    "published": "2026-12-03T08:41:26+00:00",
    "short": true,
    "kind": "short",
-   "views": 29945,
+   "views": 30799,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +76,7 @@
    "published": "2026-12-03T08:07:56+00:00",
    "short": true,
    "kind": "short",
-   "views": 44222,
+   "views": 46625,
    "excerpt": "",
    "description": ""
   },
@@ -66,7 +86,7 @@
    "published": "2026-12-03T07:29:31+00:00",
    "short": true,
    "kind": "short",
-   "views": 20883,
+   "views": 21402,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +106,7 @@
    "published": "2026-12-01T07:49:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 45187,
+   "views": 45660,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +116,7 @@
    "published": "2026-12-01T06:39:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 20621,
+   "views": 21269,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +126,7 @@
    "published": "2026-12-01T06:33:47+00:00",
    "short": true,
    "kind": "short",
-   "views": 16990,
+   "views": 17290,
    "excerpt": "",
    "description": ""
   },
@@ -116,7 +136,7 @@
    "published": "2026-12-01T06:16:09+00:00",
    "short": true,
    "kind": "short",
-   "views": 24648,
+   "views": 25241,
    "excerpt": "",
    "description": ""
   },
@@ -126,7 +146,7 @@
    "published": "2026-12-01T05:48:37+00:00",
    "short": true,
    "kind": "short",
-   "views": 46546,
+   "views": 47613,
    "excerpt": "",
    "description": ""
   },
@@ -136,7 +156,7 @@
    "published": "2026-12-01T04:55:17+00:00",
    "short": true,
    "kind": "short",
-   "views": 29974,
+   "views": 30194,
    "excerpt": "",
    "description": ""
   },
@@ -156,7 +176,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 31068,
+   "views": 31413,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！",
    "description": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！\n\n00:00 オープニング\n01:06 敵部門\n04:37 超本能部門\n08:07 第四形態部門\n14:40 コラボ部門\n21:40 限定部門\n28:48 特別賞\n\n【メンバーになると】\nアーカイブ、メンバー限定の企画動画などが見れます！\n\n#にゃんこ大戦争 #バロンドール #るるゲーム"
   },
@@ -779,26 +799,6 @@
    "views": 24378,
    "excerpt": "",
    "description": ""
-  },
-  {
-   "id": "pfwN5VGo0Gs",
-   "title": "ハヤブサとコンボーイズの最高のステージがココ",
-   "published": "2026-11-14T02:28:22+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 56730,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "9-GOnFvJv54",
-   "title": "14周年【にゃんこ大戦争】",
-   "published": "2026-11-13T12:35:59+00:00",
-   "short": false,
-   "kind": "live",
-   "views": 1929,
-   "excerpt": "・道義（道徳、モラル、配慮、いわゆる人としての部分）",
-   "description": "チャンネル登録者10万人目指しているのでチャンネル登録、いいね、宜しくお願い致します！\n\n【生配信において大事なこと】\n・道義（道徳、モラル、配慮、いわゆる人としての部分）\n・ネット特有の言葉遣い、立ち回り、未公開情報やネタバレはご遠慮ください\n・質問はなるべく具体的にが望ましい\n\n【メンバーになると↓】\nアーカイブ＆メンバー限定動画が見れます！\nhttps://www.youtube.com/channel/UCI4sJGfpJaa15xWM8D78pAg/join\n\n【X】\ntwitter.com/Uno_RuL\n\n【Lv.60にするならどっち？】\nhttps://www.youtube.com/playlist?list=PLf8nCzBbZyLU\n\n#にゃんこ大戦争 #雑談"
   }
  ],
  "sub": [
@@ -878,7 +878,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1810,
+   "views": 1811,
    "excerpt": "",
    "description": ""
   },
@@ -928,7 +928,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2954,
+   "views": 2955,
    "excerpt": "",
    "description": ""
   },
