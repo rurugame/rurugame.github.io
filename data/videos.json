@@ -1,6 +1,26 @@
 {
  "videos": [
   {
+   "id": "41nZhs7kcEE",
+   "title": "スペクトルキャットは得意属性にマジで負けない",
+   "published": "2026-12-10T10:36:28+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 24242,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "uykgHRuWXDA",
+   "title": "ルガ族全員に超賢者特効がついたら？",
+   "published": "2026-12-10T08:55:56+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 6669,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "XE2beL-GLQM",
    "title": "14周年【にゃんこ大戦争】",
    "published": "2026-12-09T12:51:54+00:00",
@@ -16,7 +36,7 @@
    "published": "2026-12-09T10:36:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 33390,
+   "views": 39981,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +46,7 @@
    "published": "2026-12-09T10:09:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 7561,
+   "views": 10511,
    "excerpt": "",
    "description": ""
   },
@@ -36,7 +56,7 @@
    "published": "2026-12-09T09:17:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 39757,
+   "views": 44058,
    "excerpt": "",
    "description": ""
   },
@@ -46,7 +66,7 @@
    "published": "2026-12-09T08:23:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 6201,
+   "views": 8405,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +76,7 @@
    "published": "2026-12-09T07:53:21+00:00",
    "short": true,
    "kind": "short",
-   "views": 6833,
+   "views": 9064,
    "excerpt": "",
    "description": ""
   },
@@ -66,7 +86,7 @@
    "published": "2026-12-08T06:55:22+00:00",
    "short": true,
    "kind": "short",
-   "views": 18365,
+   "views": 18924,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +96,7 @@
    "published": "2026-12-08T06:35:10+00:00",
    "short": true,
    "kind": "short",
-   "views": 13757,
+   "views": 14227,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +106,7 @@
    "published": "2026-12-08T05:20:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 43420,
+   "views": 45972,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +116,7 @@
    "published": "2026-12-08T00:05:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 9214,
+   "views": 9669,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +126,7 @@
    "published": "2026-12-07T23:00:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 14589,
+   "views": 15262,
    "excerpt": "",
    "description": ""
   },
@@ -126,7 +146,7 @@
    "published": "2026-12-06T08:25:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 10983,
+   "views": 11267,
    "excerpt": "",
    "description": ""
   },
@@ -136,7 +156,7 @@
    "published": "2026-12-06T06:54:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 15873,
+   "views": 16101,
    "excerpt": "",
    "description": ""
   },
@@ -146,7 +166,7 @@
    "published": "2026-12-06T06:23:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 11173,
+   "views": 11386,
    "excerpt": "",
    "description": ""
   },
@@ -336,7 +356,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 37591,
+   "views": 37962,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！",
    "description": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！\n\n00:00 オープニング\n01:06 敵部門\n04:37 超本能部門\n08:07 第四形態部門\n14:40 コラボ部門\n21:40 限定部門\n28:48 特別賞\n\n【メンバーになると】\nアーカイブ、メンバー限定の企画動画などが見れます！\n\n#にゃんこ大戦争 #バロンドール #るるゲーム"
   },
@@ -779,26 +799,6 @@
    "views": 50435,
    "excerpt": "",
    "description": ""
-  },
-  {
-   "id": "1-wLBDaWfRU",
-   "title": "黒ルーノと白ルナどっちをLv.60にする？の回答はこれ一択です",
-   "published": "2026-11-19T03:43:32+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 70612,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "rY-TxiFumUw",
-   "title": "パラディンと成田は良キャラ",
-   "published": "2026-11-19T02:59:16+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 38270,
-   "excerpt": "",
-   "description": ""
   }
  ],
  "sub": [
@@ -828,7 +828,7 @@
    "published": "2026-10-16T04:16:19+00:00",
    "short": false,
    "kind": "live",
-   "views": 1398,
+   "views": 1399,
    "excerpt": "",
    "description": "#スマブラSP #スマブラ #shorts"
   },
@@ -948,7 +948,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3273,
+   "views": 3274,
    "excerpt": "",
    "description": ""
   },
