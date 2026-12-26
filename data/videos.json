@@ -1,12 +1,52 @@
 {
  "videos": [
   {
+   "id": "CQcWcesQR9U",
+   "title": "にゃんこ大戦争はすごいゲーム",
+   "published": "2026-12-26T09:26:20+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 9184,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "9Io3lTPr3F0",
+   "title": "ノビランの表情を汲み取る男",
+   "published": "2026-12-26T09:00:40+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 3235,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "BI-DeIbOt0s",
+   "title": "脱獄イベントが終わり、その感想",
+   "published": "2026-12-26T08:51:55+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 4131,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "f5GVKq5vH9o",
+   "title": "コスモの魅力を30秒で語る",
+   "published": "2026-12-26T08:31:46+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 14666,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "RbPQlvJHfsI",
    "title": "異界にゃんこ塔50階 勝利に驚く男",
    "published": "2026-12-25T08:05:18+00:00",
    "short": true,
    "kind": "short",
-   "views": 53602,
+   "views": 67265,
    "excerpt": "",
    "description": ""
   },
@@ -16,7 +56,7 @@
    "published": "2026-12-24T07:51:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 96859,
+   "views": 117167,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +66,7 @@
    "published": "2026-12-23T22:44:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 80110,
+   "views": 81619,
    "excerpt": "",
    "description": ""
   },
@@ -46,7 +86,7 @@
    "published": "2026-12-23T07:53:23+00:00",
    "short": true,
    "kind": "short",
-   "views": 44674,
+   "views": 47106,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +96,7 @@
    "published": "2026-12-23T07:29:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 3372,
+   "views": 3673,
    "excerpt": "",
    "description": ""
   },
@@ -66,7 +106,7 @@
    "published": "2026-12-23T06:17:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 20310,
+   "views": 21309,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +116,7 @@
    "published": "2026-12-22T05:57:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 15494,
+   "views": 15782,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +126,7 @@
    "published": "2026-12-22T05:33:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 34122,
+   "views": 34910,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +136,7 @@
    "published": "2026-12-22T04:05:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 19799,
+   "views": 20260,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +146,7 @@
    "published": "2026-12-21T21:56:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 17620,
+   "views": 17838,
    "excerpt": "",
    "description": ""
   },
@@ -116,7 +156,7 @@
    "published": "2026-12-21T09:50:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 11368,
+   "views": 11864,
    "excerpt": "",
    "description": ""
   },
@@ -759,46 +799,6 @@
    "views": 39818,
    "excerpt": "",
    "description": ""
-  },
-  {
-   "id": "rl12O-8q12g",
-   "title": "ウィンディとサンディア、どっちを育てるか？",
-   "published": "2026-12-03T22:00:21+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 31149,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "qy3VKxogHZg",
-   "title": "カンナは良キャラ",
-   "published": "2026-12-03T10:15:06+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 15371,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "l_XebHt7ceY",
-   "title": "【VS ニャンダム】織田とエターニスを見比べてみる",
-   "published": "2026-12-03T10:09:30+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 54706,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "v7mMMz-bBs8",
-   "title": "にゃんまのLv.60は第四形態確定か？",
-   "published": "2026-12-03T08:41:26+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 37328,
-   "excerpt": "",
-   "description": ""
   }
  ],
  "sub": [
@@ -808,7 +808,7 @@
    "published": "2026-10-20T03:34:22+00:00",
    "short": false,
    "kind": "live",
-   "views": 1051,
+   "views": 1052,
    "excerpt": "",
    "description": "#スマブラSP #スマブラ #shorts"
   },
@@ -878,7 +878,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1844,
+   "views": 1845,
    "excerpt": "",
    "description": ""
   },
@@ -928,7 +928,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2987,
+   "views": 2989,
    "excerpt": "",
    "description": ""
   },
@@ -1048,7 +1048,7 @@
    "published": "2025-08-29T14:54:35+00:00",
    "short": true,
    "kind": "short",
-   "views": 2031,
+   "views": 2032,
    "excerpt": "",
    "description": ""
   },
