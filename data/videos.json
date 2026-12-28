@@ -1,12 +1,52 @@
 {
  "videos": [
   {
+   "id": "uRelzHWFa9w",
+   "title": "最近限定キャラばかりで勝つ喜びが…",
+   "published": "2026-12-28T07:17:49+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 8425,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "CSyGO_3ko3I",
+   "title": "Lv.60候補を3体挙げるなら",
+   "published": "2026-12-28T05:35:33+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 25509,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "sj3WQGnDw9s",
+   "title": "活きのいい魚",
+   "published": "2026-12-28T05:28:53+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 8709,
+   "excerpt": "",
+   "description": ""
+  },
+  {
+   "id": "Mt6dA1QxY0U",
+   "title": "グランドンは魂攻撃解放、シーガレオンは解放しない",
+   "published": "2026-12-28T05:12:19+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 7842,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "TllKRpuSkYY",
    "title": "対浮きで見た場合のカイと前田の違いは？",
    "published": "2026-12-26T23:57:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 19741,
+   "views": 22129,
    "excerpt": "",
    "description": ""
   },
@@ -16,7 +56,7 @@
    "published": "2026-12-26T09:26:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 20550,
+   "views": 21754,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +66,7 @@
    "published": "2026-12-26T09:00:40+00:00",
    "short": true,
    "kind": "short",
-   "views": 6814,
+   "views": 7632,
    "excerpt": "",
    "description": ""
   },
@@ -36,7 +76,7 @@
    "published": "2026-12-26T08:51:55+00:00",
    "short": true,
    "kind": "short",
-   "views": 13090,
+   "views": 14476,
    "excerpt": "",
    "description": ""
   },
@@ -46,7 +86,7 @@
    "published": "2026-12-26T08:31:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 33997,
+   "views": 38756,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +96,7 @@
    "published": "2026-12-25T08:05:18+00:00",
    "short": true,
    "kind": "short",
-   "views": 77558,
+   "views": 80180,
    "excerpt": "",
    "description": ""
   },
@@ -66,7 +106,7 @@
    "published": "2026-12-24T07:51:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 141996,
+   "views": 152895,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +116,7 @@
    "published": "2026-12-23T22:44:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 84269,
+   "views": 84982,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +136,7 @@
    "published": "2026-12-23T07:53:23+00:00",
    "short": true,
    "kind": "short",
-   "views": 49890,
+   "views": 51207,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +146,7 @@
    "published": "2026-12-23T07:29:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 4332,
+   "views": 4461,
    "excerpt": "",
    "description": ""
   },
@@ -116,7 +156,7 @@
    "published": "2026-12-23T06:17:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 22281,
+   "views": 22560,
    "excerpt": "",
    "description": ""
   },
@@ -759,46 +799,6 @@
    "views": 16101,
    "excerpt": "",
    "description": ""
-  },
-  {
-   "id": "AHU3fe1iUWc",
-   "title": "ガメレオンの本能玉は？",
-   "published": "2026-12-06T06:23:42+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 11386,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "6bNpQjvHbGE",
-   "title": "NPとプラス値、どんな基準で分けているか？",
-   "published": "2026-12-06T05:37:48+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 22445,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "3o4qgcj4Gho",
-   "title": "カイ、前田、アマテラス、誰を育てるか？",
-   "published": "2026-12-05T02:00:16+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 33385,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "LgBMZUY0Q-Y",
-   "title": "Lv.60のハデスについて",
-   "published": "2026-12-04T23:00:13+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 45544,
-   "excerpt": "",
-   "description": ""
   }
  ],
  "sub": [
@@ -878,7 +878,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1845,
+   "views": 1850,
    "excerpt": "",
    "description": ""
   },
@@ -968,7 +968,7 @@
    "published": "2026-07-09T23:00:12+00:00",
    "short": true,
    "kind": "short",
-   "views": 1631,
+   "views": 1633,
    "excerpt": "",
    "description": ""
   },
