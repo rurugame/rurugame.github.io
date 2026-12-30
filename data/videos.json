@@ -1,6 +1,16 @@
 {
  "videos": [
   {
+   "id": "oV1AVNDwSao",
+   "title": "最近のカメラについて",
+   "published": "2026-12-30T01:46:52+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 339,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "ZFeWb1-BiDI",
    "title": "年納め【にゃんこ大戦争】",
    "published": "2026-12-29T13:26:39+00:00",
@@ -16,7 +26,7 @@
    "published": "2026-12-29T10:24:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 15162,
+   "views": 16194,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +36,7 @@
    "published": "2026-12-29T06:32:27+00:00",
    "short": true,
    "kind": "short",
-   "views": 14863,
+   "views": 15468,
    "excerpt": "",
    "description": ""
   },
@@ -36,7 +46,7 @@
    "published": "2026-12-29T04:54:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 5957,
+   "views": 6185,
    "excerpt": "",
    "description": ""
   },
@@ -46,7 +56,7 @@
    "published": "2026-12-28T22:32:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 27010,
+   "views": 27462,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +66,7 @@
    "published": "2026-12-28T07:17:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 22431,
+   "views": 22563,
    "excerpt": "",
    "description": ""
   },
@@ -66,7 +76,7 @@
    "published": "2026-12-28T05:35:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 63631,
+   "views": 64212,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +86,7 @@
    "published": "2026-12-28T05:28:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 16162,
+   "views": 16268,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +96,7 @@
    "published": "2026-12-28T05:12:19+00:00",
    "short": true,
    "kind": "short",
-   "views": 15086,
+   "views": 15219,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +106,7 @@
    "published": "2026-12-26T23:57:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 23843,
+   "views": 23947,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +116,7 @@
    "published": "2026-12-26T09:26:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 22753,
+   "views": 22786,
    "excerpt": "",
    "description": ""
   },
@@ -116,7 +126,7 @@
    "published": "2026-12-26T09:00:40+00:00",
    "short": true,
    "kind": "short",
-   "views": 8549,
+   "views": 8566,
    "excerpt": "",
    "description": ""
   },
@@ -126,7 +136,7 @@
    "published": "2026-12-26T08:51:55+00:00",
    "short": true,
    "kind": "short",
-   "views": 16015,
+   "views": 16148,
    "excerpt": "",
    "description": ""
   },
@@ -136,7 +146,7 @@
    "published": "2026-12-26T08:31:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 41947,
+   "views": 42011,
    "excerpt": "",
    "description": ""
   },
@@ -146,7 +156,7 @@
    "published": "2026-12-25T08:05:18+00:00",
    "short": true,
    "kind": "short",
-   "views": 84585,
+   "views": 84949,
    "excerpt": "",
    "description": ""
   },
@@ -787,16 +797,6 @@
    "short": true,
    "kind": "short",
    "views": 14511,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "rOyRJ68gbns",
-   "title": "このペンギンも相当ヤバいやつ",
-   "published": "2026-12-08T05:20:44+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 47199,
    "excerpt": "",
    "description": ""
   }
