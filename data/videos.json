@@ -1,12 +1,22 @@
 {
  "videos": [
   {
+   "id": "jkyCGroBlg0",
+   "title": "対アカンゾウ適正キャラ",
+   "published": "2026-12-30T13:43:21+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 9819,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "JyVcDKQ3hME",
    "title": "上杉とクウ、育てるならどっち？",
    "published": "2026-12-30T03:58:43+00:00",
    "short": true,
    "kind": "short",
-   "views": 6783,
+   "views": 11394,
    "excerpt": "",
    "description": ""
   },
@@ -16,7 +26,7 @@
    "published": "2026-12-30T01:46:52+00:00",
    "short": true,
    "kind": "short",
-   "views": 29118,
+   "views": 46320,
    "excerpt": "",
    "description": ""
   },
@@ -36,7 +46,7 @@
    "published": "2026-12-29T10:24:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 18885,
+   "views": 20348,
    "excerpt": "",
    "description": ""
   },
@@ -46,7 +56,7 @@
    "published": "2026-12-29T06:32:27+00:00",
    "short": true,
    "kind": "short",
-   "views": 16999,
+   "views": 17727,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +66,7 @@
    "published": "2026-12-29T04:54:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 6761,
+   "views": 7127,
    "excerpt": "",
    "description": ""
   },
@@ -66,7 +76,7 @@
    "published": "2026-12-28T22:32:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 28345,
+   "views": 29004,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +86,7 @@
    "published": "2026-12-28T07:17:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 22970,
+   "views": 23335,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +96,7 @@
    "published": "2026-12-28T05:35:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 67152,
+   "views": 69567,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +106,7 @@
    "published": "2026-12-28T05:28:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 16757,
+   "views": 17091,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +116,7 @@
    "published": "2026-12-28T05:12:19+00:00",
    "short": true,
    "kind": "short",
-   "views": 15690,
+   "views": 16036,
    "excerpt": "",
    "description": ""
   },
@@ -116,7 +126,7 @@
    "published": "2026-12-26T23:57:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 24288,
+   "views": 24570,
    "excerpt": "",
    "description": ""
   },
@@ -126,7 +136,7 @@
    "published": "2026-12-26T09:26:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 23058,
+   "views": 23364,
    "excerpt": "",
    "description": ""
   },
@@ -136,7 +146,7 @@
    "published": "2026-12-26T09:00:40+00:00",
    "short": true,
    "kind": "short",
-   "views": 8746,
+   "views": 9003,
    "excerpt": "",
    "description": ""
   },
@@ -146,7 +156,7 @@
    "published": "2026-12-26T08:51:55+00:00",
    "short": true,
    "kind": "short",
-   "views": 16360,
+   "views": 16712,
    "excerpt": "",
    "description": ""
   },
@@ -789,16 +799,6 @@
    "views": 9296,
    "excerpt": "",
    "description": ""
-  },
-  {
-   "id": "oqw5jfhrCgs",
-   "title": "カイの本能玉は？",
-   "published": "2026-12-08T06:55:22+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 19206,
-   "excerpt": "",
-   "description": ""
   }
  ],
  "sub": [
@@ -878,7 +878,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1856,
+   "views": 1857,
    "excerpt": "",
    "description": ""
   },
@@ -928,7 +928,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 3001,
+   "views": 3002,
    "excerpt": "",
    "description": ""
   },
@@ -938,7 +938,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6233,
+   "views": 6234,
    "excerpt": "",
    "description": ""
   },
@@ -948,7 +948,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3286,
+   "views": 3287,
    "excerpt": "",
    "description": ""
   },
