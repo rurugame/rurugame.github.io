@@ -1,12 +1,22 @@
 {
  "videos": [
   {
+   "id": "1dfVP6lV5fw",
+   "title": "スペクトルキャットとカリファ 育てるならどっち？",
+   "published": "2026-12-31T07:11:24+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 16374,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "5DVj1UmoKT0",
    "title": "超極の第三形態について",
    "published": "2026-12-31T02:10:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 14708,
+   "views": 30478,
    "excerpt": "",
    "description": ""
   },
@@ -16,7 +26,7 @@
    "published": "2026-12-30T13:43:21+00:00",
    "short": true,
    "kind": "short",
-   "views": 23801,
+   "views": 26242,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +36,7 @@
    "published": "2026-12-30T03:58:43+00:00",
    "short": true,
    "kind": "short",
-   "views": 13302,
+   "views": 13865,
    "excerpt": "",
    "description": ""
   },
@@ -36,7 +46,7 @@
    "published": "2026-12-30T01:46:52+00:00",
    "short": true,
    "kind": "short",
-   "views": 58136,
+   "views": 62727,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +66,7 @@
    "published": "2026-12-29T10:24:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 21721,
+   "views": 22330,
    "excerpt": "",
    "description": ""
   },
@@ -66,7 +76,7 @@
    "published": "2026-12-29T06:32:27+00:00",
    "short": true,
    "kind": "short",
-   "views": 18322,
+   "views": 18668,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +86,7 @@
    "published": "2026-12-29T04:54:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 7365,
+   "views": 7640,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +96,7 @@
    "published": "2026-12-28T22:32:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 29499,
+   "views": 29842,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +106,7 @@
    "published": "2026-12-28T07:17:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 23645,
+   "views": 23868,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +116,7 @@
    "published": "2026-12-28T05:35:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 71628,
+   "views": 72678,
    "excerpt": "",
    "description": ""
   },
@@ -116,7 +126,7 @@
    "published": "2026-12-28T05:28:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 17374,
+   "views": 17594,
    "excerpt": "",
    "description": ""
   },
@@ -126,7 +136,7 @@
    "published": "2026-12-28T05:12:19+00:00",
    "short": true,
    "kind": "short",
-   "views": 16304,
+   "views": 16653,
    "excerpt": "",
    "description": ""
   },
@@ -136,7 +146,7 @@
    "published": "2026-12-26T23:57:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 24810,
+   "views": 25262,
    "excerpt": "",
    "description": ""
   },
@@ -146,7 +156,7 @@
    "published": "2026-12-26T09:26:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 23531,
+   "views": 23639,
    "excerpt": "",
    "description": ""
   },
@@ -789,16 +799,6 @@
    "views": 47355,
    "excerpt": "",
    "description": ""
-  },
-  {
-   "id": "K2fH4Q9OcNU",
-   "title": "レイカの本能玉は？",
-   "published": "2026-12-09T08:23:42+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 9629,
-   "excerpt": "",
-   "description": ""
   }
  ],
  "sub": [
@@ -808,7 +808,7 @@
    "published": "2026-10-20T03:34:22+00:00",
    "short": false,
    "kind": "live",
-   "views": 1061,
+   "views": 1062,
    "excerpt": "",
    "description": "#スマブラSP #スマブラ #shorts"
   },
@@ -878,7 +878,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1861,
+   "views": 1864,
    "excerpt": "",
    "description": ""
   },
@@ -928,7 +928,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 3002,
+   "views": 3006,
    "excerpt": "",
    "description": ""
   },
@@ -938,7 +938,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6234,
+   "views": 6237,
    "excerpt": "",
    "description": ""
   },
@@ -1018,7 +1018,7 @@
    "published": "2026-02-10T10:00:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 751,
+   "views": 753,
    "excerpt": "",
    "description": ""
   },
