@@ -1,12 +1,22 @@
 {
  "videos": [
   {
+   "id": "5DVj1UmoKT0",
+   "title": "超極の第三形態について",
+   "published": "2026-12-31T02:10:45+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 14708,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "jkyCGroBlg0",
    "title": "対アカンゾウ適正キャラ",
    "published": "2026-12-30T13:43:21+00:00",
    "short": true,
    "kind": "short",
-   "views": 17581,
+   "views": 23801,
    "excerpt": "",
    "description": ""
   },
@@ -16,7 +26,7 @@
    "published": "2026-12-30T03:58:43+00:00",
    "short": true,
    "kind": "short",
-   "views": 12113,
+   "views": 13302,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +36,7 @@
    "published": "2026-12-30T01:46:52+00:00",
    "short": true,
    "kind": "short",
-   "views": 51474,
+   "views": 58136,
    "excerpt": "",
    "description": ""
   },
@@ -46,7 +56,7 @@
    "published": "2026-12-29T10:24:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 20787,
+   "views": 21721,
    "excerpt": "",
    "description": ""
   },
@@ -56,7 +66,7 @@
    "published": "2026-12-29T06:32:27+00:00",
    "short": true,
    "kind": "short",
-   "views": 17922,
+   "views": 18322,
    "excerpt": "",
    "description": ""
   },
@@ -66,7 +76,7 @@
    "published": "2026-12-29T04:54:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 7242,
+   "views": 7365,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +86,7 @@
    "published": "2026-12-28T22:32:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 29255,
+   "views": 29499,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +96,7 @@
    "published": "2026-12-28T07:17:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 23455,
+   "views": 23645,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +106,7 @@
    "published": "2026-12-28T05:35:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 70559,
+   "views": 71628,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +116,7 @@
    "published": "2026-12-28T05:28:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 17201,
+   "views": 17374,
    "excerpt": "",
    "description": ""
   },
@@ -116,7 +126,7 @@
    "published": "2026-12-28T05:12:19+00:00",
    "short": true,
    "kind": "short",
-   "views": 16160,
+   "views": 16304,
    "excerpt": "",
    "description": ""
   },
@@ -126,7 +136,7 @@
    "published": "2026-12-26T23:57:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 24681,
+   "views": 24810,
    "excerpt": "",
    "description": ""
   },
@@ -136,7 +146,7 @@
    "published": "2026-12-26T09:26:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 23450,
+   "views": 23531,
    "excerpt": "",
    "description": ""
   },
@@ -146,7 +156,7 @@
    "published": "2026-12-26T09:00:40+00:00",
    "short": true,
    "kind": "short",
-   "views": 9079,
+   "views": 9148,
    "excerpt": "",
    "description": ""
   },
@@ -787,16 +797,6 @@
    "short": true,
    "kind": "short",
    "views": 9629,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "VqmPDbgDpYI",
-   "title": "伊達ちゃんの本能玉は？",
-   "published": "2026-12-09T07:53:21+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 9296,
    "excerpt": "",
    "description": ""
   }
