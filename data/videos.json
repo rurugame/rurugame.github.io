@@ -1,12 +1,22 @@
 {
  "videos": [
   {
+   "id": "H9AZq-O_hUs",
+   "title": "今使ってて一番楽しいキャラ",
+   "published": "2027-01-01T21:05:04+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 1818,
+   "excerpt": "",
+   "description": ""
+  },
+  {
    "id": "1dfVP6lV5fw",
    "title": "スペクトルキャットとカリファ 育てるならどっち？",
    "published": "2026-12-31T07:11:24+00:00",
    "short": true,
    "kind": "short",
-   "views": 25001,
+   "views": 25245,
    "excerpt": "",
    "description": ""
   },
@@ -16,7 +26,7 @@
    "published": "2026-12-31T02:10:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 42907,
+   "views": 43348,
    "excerpt": "",
    "description": ""
   },
@@ -26,7 +36,7 @@
    "published": "2026-12-30T13:43:21+00:00",
    "short": true,
    "kind": "short",
-   "views": 28804,
+   "views": 28930,
    "excerpt": "",
    "description": ""
   },
@@ -36,7 +46,7 @@
    "published": "2026-12-30T03:58:43+00:00",
    "short": true,
    "kind": "short",
-   "views": 15407,
+   "views": 15500,
    "excerpt": "",
    "description": ""
   },
@@ -46,7 +56,7 @@
    "published": "2026-12-30T01:46:52+00:00",
    "short": true,
    "kind": "short",
-   "views": 72543,
+   "views": 73545,
    "excerpt": "",
    "description": ""
   },
@@ -66,7 +76,7 @@
    "published": "2026-12-29T10:24:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 23503,
+   "views": 23696,
    "excerpt": "",
    "description": ""
   },
@@ -76,7 +86,7 @@
    "published": "2026-12-29T06:32:27+00:00",
    "short": true,
    "kind": "short",
-   "views": 19356,
+   "views": 19496,
    "excerpt": "",
    "description": ""
   },
@@ -86,7 +96,7 @@
    "published": "2026-12-29T04:54:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 8098,
+   "views": 8187,
    "excerpt": "",
    "description": ""
   },
@@ -96,7 +106,7 @@
    "published": "2026-12-28T22:32:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 30632,
+   "views": 30742,
    "excerpt": "",
    "description": ""
   },
@@ -106,7 +116,7 @@
    "published": "2026-12-28T07:17:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 24720,
+   "views": 24833,
    "excerpt": "",
    "description": ""
   },
@@ -116,7 +126,7 @@
    "published": "2026-12-28T05:35:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 77603,
+   "views": 77972,
    "excerpt": "",
    "description": ""
   },
@@ -126,7 +136,7 @@
    "published": "2026-12-28T05:28:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 18072,
+   "views": 18145,
    "excerpt": "",
    "description": ""
   },
@@ -136,7 +146,7 @@
    "published": "2026-12-28T05:12:19+00:00",
    "short": true,
    "kind": "short",
-   "views": 17527,
+   "views": 17592,
    "excerpt": "",
    "description": ""
   },
@@ -146,7 +156,7 @@
    "published": "2026-12-26T23:57:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 26443,
+   "views": 26481,
    "excerpt": "",
    "description": ""
   },
@@ -787,16 +797,6 @@
    "short": true,
    "kind": "short",
    "views": 15288,
-   "excerpt": "",
-   "description": ""
-  },
-  {
-   "id": "XftROqsWXkE",
-   "title": "ムートの本能玉は？",
-   "published": "2026-12-09T09:17:02+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 47355,
    "excerpt": "",
    "description": ""
   }
